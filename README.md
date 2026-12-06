@@ -47,24 +47,19 @@
 <img src="https://i.postimg.cc/P56vbCB1/In-Shot-20261024-201540422.png" width="150"> 
 </summary>
 
-<br>
-
-<table>
-<tr><td align="center">
-
 <a href="https://github.com/title-town"><b>@title-town</b></a> ☆
 <a href="https://github.com/pt-hall-of-media"><b>@pt-hall-of-media</b></a> ☆
-<a href="https://github.com/pt-walk-of-fame"><b>@pt-walk-of-fame</b></a> ☆<br><br>
-<a href="https://github.com/pt-of-awesomeness"><b>@pt-of-awesomeness</b></a> ☆<br><br>
-<a href="https://github.com/pt-contributers"><b>@pt-contributers</b></a> ☆<br><br>
-<a href="https://github.com/pt-nominations"><b>@pt-nominations</b></a> ☆<br><br>
-<a href="https://github.com/pt-fashion"><b>@pt-fashion</b></a> ☆<br><br>
-<a href="https://github.com/PT-FANtastic-Hall"><b>@PT-FANtastic-Hall</b></a> ☆<br><br>
-<a href="https://github.com/choco-town"><b>@choco-town</b></a> ☆<br><br>
-<a href="https://github.com/casinotown"><b>@casinotown</b></a> ☆<br><br>
-<a href="https://github.com/entitlement-town"><b>@entitlement-town</b></a> ☆<br><br>
+<a href="https://github.com/pt-walk-of-fame"><b>@pt-walk-of-fame</b></a> ☆
+<a href="https://github.com/pt-of-awesomeness"><b>@pt-of-awesomeness</b></a> ☆
+<a href="https://github.com/pt-contributers"><b>@pt-contributers</b></a> ☆
+<a href="https://github.com/pt-nominations"><b>@pt-nominations</b></a> ☆
+<a href="https://github.com/pt-fashion"><b>@pt-fashion</b></a> ☆
+<a href="https://github.com/PT-FANtastic-Hall"><b>@PT-FANtastic-Hall</b></a> ☆
+<a href="https://github.com/choco-town"><b>@choco-town</b></a> ☆
+<a href="https://github.com/casinotown"><b>@casinotown</b></a> ☆
+<a href="https://github.com/entitlement-town"><b>@entitlement-town</b></a> ☆
 <a href="https://github.com/pt-everypony"><b>@pt-everypony</b></a> ☆
-
+<a href="https://github.com/pt-fandom"><b>@pt-fandom</b></a>
 
 </td></tr>
 </table>
