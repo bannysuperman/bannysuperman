@@ -87,7 +87,7 @@
 
 
 
-<p align="center">$\color{#436734}{\textsf{𝑪𝒍𝒂𝒓𝒌 𝑲𝒆𝒏𝒕}}$ $\color{#c58300}{\textsf{𝑂𝑓}}$ $\color{#a70900}{\textsf{𝑷𝒐𝒏𝒚 𝑻𝒐𝒘𝒏}}$
+<p align="center">$\color{#436734}{\textsf{𝑪𝒍𝒂𝒓𝒌 𝑲𝒆𝒏𝒕}}$ $\color{#436734}{\textsf{/}}$ $\color{#c58300}{\textsf{𝑺𝒖𝒑𝒆𝒓𝒎𝒂𝒏}}$ $\color{#c58300}{\textsf{𝑂𝑓}}$ $\color{#a70900}{\textsf{𝑷𝒐𝒏𝒚 𝑻𝒐𝒘𝒏}}$
 
 
 
