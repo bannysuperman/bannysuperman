@@ -61,7 +61,8 @@
 <a href="https://github.com/pt-everypony"><b>@pt-everypony</b></a> ☆
 <a href="https://github.com/pt-fandom"><b>@pt-fandom</b></a> ☆ 
 <a href="https://github.com/Bunny-town"><b>@Bunny-town</b></a> ☆
-<a href="https://github.com/pt-hall-of-fans"><b>@pt-hall-of-fans</b></a>
+<a href="https://github.com/pt-hall-of-fans"><b>@pt-hall-of-fans</b></a> ☆
+<a href="https://github.com/juminotown"><b>@juminotown</b></a>
 
 </td></tr>
 </table>
